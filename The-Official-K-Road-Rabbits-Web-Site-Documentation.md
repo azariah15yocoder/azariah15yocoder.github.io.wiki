@@ -18,3 +18,5 @@ This page is the one that every rabbit fan will love. This is where the user get
 
 ## Future Updates
 Later on, the domain name of the site will be changed to a more formal name. azariah15yocoder.github.io doesn't sound really professional. So, we're going to fix that. Also, a video page might be made after the Home page won't be able to hold many videos (or when the video view starts to clutter).
+
+A few more changes that will occur is that this entire documentation will be updated. This documentation will explain how to use the K Road Rabbits web site.
